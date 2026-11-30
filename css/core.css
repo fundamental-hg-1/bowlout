@@ -314,7 +314,7 @@ h1, h2, h3, h4 {
   width: 100%;
   max-height: 320px;
   object-fit: contain;
-  padding: 18px;
+  padding: 18px; margin: 0 auto;
 }
 
 .hero-showcase .caption,
@@ -868,29 +868,71 @@ h1, h2, h3, h4 {
 }
 }
 
-/* Standout Multi-Tone Visible H1 */
+/* Standout Multi-Tone Centered Full-Width H1 */
+.hero-grid {
+  align-items: start;
+}
+
+.hero-grid > div:first-child {
+  display: contents;
+}
+
+.hero-grid > div:first-child > * {
+  grid-column: 1;
+}
+
+.hero-grid > .hero-showcase {
+  grid-column: 2;
+  grid-row: 2 / span 7;
+  align-self: center;
+}
+
 h1,
 .hero h1,
-.hero h1.hero-display {
+.hero h1.hero-display,
+.hero-grid > div:first-child > h1.hero-display {
+  grid-column: 1 / -1;
+  grid-row: 1;
   position: static !important;
-  width: auto !important;
+  width: 100% !important;
   height: auto !important;
   overflow: visible !important;
   clip: auto !important;
   clip-path: none !important;
   white-space: normal !important;
+  text-align: center;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(2.4rem, 5vw, 3.85rem);
-  line-height: 1.03;
-  letter-spacing: 0.02em;
+  font-size: clamp(2.85rem, 6.2vw, 4.85rem);
+  line-height: 1.02;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
-  margin: 0 0 16px;
+  margin: 0 auto 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.28);
 }
 
 h1 .accent,
 .hero h1 .accent {
   color: var(--brand-primary);
+}
+
+@media (max-width: 960px) {
+  .hero-grid > div:first-child > *,
+  .hero-grid > .hero-showcase {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  h1,
+  .hero h1,
+  .hero h1.hero-display,
+  .hero-grid > div:first-child > h1.hero-display {
+    font-size: clamp(2.35rem, 8.5vw, 3.35rem);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+  }
 }
 
 /* Clean Hours List Formatting (Day on left, Hours on right with crisp gap) */
