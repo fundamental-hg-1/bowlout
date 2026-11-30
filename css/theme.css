@@ -1,0 +1,112 @@
+/* ==========================================================================
+   BOWL OUT RICE AND NOODLES — BRAND THEME & VISUAL FLARE (theme.css)
+   Source: colorize.design-bowloutrn.com-palette.css
+   Palette: Midnight Navy (#061b2e), Wok-Flame Orange (#f36512),
+            Papaya Cream (#fdf0d5) & Electric Turquoise (#32d9e8)
+   ========================================================================== */
+:root {
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Raw Palette Reference Tokens */
+  --darkturquoise-100: #32d9e8;
+  --chocolate-100: #d85307;
+  --chocolate-200: #f36512;
+  --sienna-100: #c84705;
+  --orange-100: #f5a012;
+  --papayawhip-100: #fdf0d5;
+  --moccasin-100: #fde6ba;
+  --midnightblue-100: #0c263f;
+  --midnightblue-200: #102f4d;
+  --midnightblue-300: #071b2e;
+  --midnightblue-400: #04111e;
+  --darkslateblue-200: #1c446b;
+  --royalblue-100: #2f689e;
+  --lightgray-100: #c8d2dc;
+
+  /* Core Architecture Semantic Tokens */
+  --brand-primary: #f36512;
+  --brand-primary-hover: #d85307;
+  --brand-secondary: #32d9e8;
+  --text-on-brand: #ffffff;
+
+  --bg-page: #061b2e;
+  --bg-header: rgba(4, 17, 30, 0.93);
+  --bg-hero: var(--royalblue-200);
+  --bg-surface: #0c263f;
+  --bg-surface-alt: #102f4d;
+  --bg-footer: #04111e;
+
+  --text-main: #fdf0d5;
+  --text-muted: #c8d2dc;
+  --text-footer: #fde6ba;
+
+  --border-subtle: rgba(50, 217, 232, 0.18);
+  --border-strong: rgba(243, 101, 18, 0.48);
+  --shadow-card: 0 14px 34px rgba(4, 17, 30, 0.55), inset 0 1px 0 rgba(253, 240, 213, 0.10);
+}
+
+/* Bowl Out Signature Flare: Midnight Navy Depth, Flame-Orange CTAs & Cyan Highlights */
+.site-header {
+  border-bottom: 2px solid rgba(243, 101, 18, 0.45);
+}
+
+.hero-badges .badge:not(.badge-accent) {
+  background: rgba(16, 47, 77, 0.85);
+  border-color: rgba(50, 217, 232, 0.45);
+  color: #32d9e8;
+}
+
+.brand-strip .accent,
+.brand-strip strong {
+  color: #f5a012;
+}
+
+.eyebrow,
+.section-eyebrow,
+.blog-eyebrow {
+  color: #32d9e8;
+  border-color: rgba(50, 217, 232, 0.32);
+}
+
+.hero-showcase {
+  border-color: rgba(50, 217, 232, 0.34);
+  box-shadow: 0 20px 48px rgba(4, 17, 30, 0.68), 0 0 38px rgba(243, 101, 18, 0.18);
+}
+
+.menu-card,
+.menu-category-group.panel,
+.visit-card,
+.card,
+.dispatch-card {
+  border-top: 3px solid var(--brand-primary);
+}
+
+.story-monogram {
+  background: linear-gradient(135deg, #f36512 0%, #f5a012 52%, #32d9e8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-primary {
+  box-shadow: 0 8px 24px rgba(243, 101, 18, 0.38);
+}
+
+.btn-primary:hover {
+  background: #c84705;
+}
+
+/* Solid Royal Blue Hero Backdrop (replaces radial gradient) */
+.hero,
+.wrap-hero {
+  background: var(--royalblue-200);
+  background-image: none;
+}
+
+/* Distinct .badge-accent (Cyan-Turquoise pill vs. Flame-Orange .btn-primary) */
+.badge-accent,
+.hero-badges .badge.badge-accent {
+  background: #04111e;
+  border: 1px solid #32d9e8;
+  color: #32d9e8;
+}

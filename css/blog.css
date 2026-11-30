@@ -1,0 +1,403 @@
+/* ==========================================================================
+   FUNDAMENTAL HOSPITALITY GROUP — UNIFIED BLOG & DISPATCH STYLESHEET (blog.css)
+   Inherits header, footer, buttons & tokens from core.css
+   ========================================================================== */
+main.container,
+.blog-hub-page,
+.blog-post-container,
+.article-wrap {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 40px 22px 68px;
+}
+
+/* Blog Hub Hero Header */
+.blog-header {
+  padding-bottom: 24px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.blog-eyebrow,
+.blog-header .eyebrow {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+}
+
+.blog-header h1 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  text-transform: uppercase;
+  line-height: 1.08;
+  margin: 6px 0 12px;
+}
+
+.blog-header .intro {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1.04rem;
+  max-width: 65ch;
+}
+
+/* Centered 3-Card Dispatch Grid */
+.grid,
+.dispatch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+}
+
+.card,
+.dispatch-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.card:hover,
+.dispatch-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-primary);
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.pill {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface-alt);
+  color: var(--brand-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.card h2,
+.dispatch-card h2 {
+  font-size: 1.28rem;
+  line-height: 1.22;
+  margin-bottom: 10px;
+}
+
+.card h2 a:hover,
+.dispatch-card h2 a:hover {
+  color: var(--brand-primary);
+}
+
+.card p,
+.dispatch-card p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--text-muted);
+}
+
+.read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+}
+
+/* ==========================================================================
+   INDIVIDUAL DISPATCH ARTICLE LAYOUT (Supports unified & legacy post markup)
+   ========================================================================== */
+body > main:not(.container),
+.blog-post-container,
+.article-wrap,
+main.article,
+main.post {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 22px 68px;
+}
+
+.blog-post-container article,
+.article-wrap article,
+main > article,
+.post-card,
+.article-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px;
+  box-shadow: var(--shadow-card);
+}
+
+.blog-breadcrumb,
+.breadcrumb,
+.back-link {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.blog-breadcrumb a:hover,
+.breadcrumb a:hover,
+.back-link:hover {
+  color: var(--brand-primary);
+}
+
+.post-meta,
+.article-meta,
+.dispatch-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.blog-post-container h1,
+.article-wrap h1,
+main > article h1,
+.post-card h1 {
+  font-size: clamp(1.95rem, 3.8vw, 2.85rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+
+.blog-post-container h2,
+.article-wrap h2,
+main > article h2,
+.post-card h2 {
+  font-size: 1.45rem;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+  margin: 30px 0 10px;
+}
+
+.blog-post-container h3,
+.article-wrap h3,
+main > article h3,
+.post-card h3 {
+  font-size: 1.18rem;
+  text-transform: uppercase;
+  margin: 22px 0 8px;
+}
+
+.blog-post-container p,
+.article-wrap p,
+main > article p,
+.post-card p {
+  font-size: 1.03rem;
+  line-height: 1.75;
+  color: var(--text-main);
+  margin: 0 0 16px;
+}
+
+.blog-post-container ul,
+.blog-post-container ol,
+.article-wrap ul,
+.article-wrap ol,
+main > article ul,
+main > article ol,
+.post-card ul,
+.post-card ol {
+  margin: 0 0 20px;
+  padding-left: 22px;
+  display: grid;
+  gap: 8px;
+}
+
+.blog-post-container li,
+.article-wrap li,
+main > article li,
+.post-card li {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-main);
+}
+
+/* Dispatch Callout / Info Boxes & FAQ Accordions */
+.info-box,
+.callout,
+.highlight-box,
+.faq-item,
+main > article details,
+.post-card details {
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--brand-primary);
+  border-radius: var(--radius-sm);
+  padding: 16px 20px;
+  margin: 18px 0;
+}
+
+main > article summary,
+.post-card summary {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: var(--text-main);
+}
+
+main > article details p,
+.post-card details p {
+  margin: 10px 0 0;
+  font-size: 0.96rem;
+  color: var(--text-muted);
+}
+
+/* Bottom Order / Visit CTA Card on Individual Posts */
+.blog-post-cta-box,
+.post-cta,
+.cta-box,
+.cta-card {
+  margin-top: 34px;
+  padding: 26px 28px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--bg-surface-alt) 0%, var(--bg-surface) 100%);
+  border: 1px solid var(--border-strong);
+  border-left: 4px solid var(--brand-primary);
+  box-shadow: var(--shadow-card);
+}
+
+.blog-post-cta-box h2,
+.blog-post-cta-box h3,
+.post-cta h2,
+.post-cta h3,
+.cta-box h2,
+.cta-box h3,
+.cta-card h2,
+.cta-card h3 {
+  margin-top: 0;
+  color: var(--text-main);
+}
+
+.blog-cta-actions,
+.cta-actions,
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  body > main:not(.container),
+  .blog-post-container,
+  .article-wrap,
+  main.article,
+  main.post {
+    padding: 24px 16px 46px;
+  }
+
+  .blog-post-container article,
+  .article-wrap article,
+  main > article,
+  .post-card,
+  .article-card {
+    padding: 22px 18px;
+    border-radius: var(--radius-md);
+  }
+
+  .blog-post-cta-box,
+  .post-cta,
+  .cta-box,
+  .cta-card {
+    padding: 20px 18px;
+  }
+
+  .blog-cta-actions .btn,
+  .cta-actions .btn,
+  .cta-buttons .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+}
+
+/* Responsive Blog Grid */
+@media (max-width: 960px) {
+  .grid,
+  .dispatch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  main.container,
+  .blog-hub-page,
+  .blog-post-container,
+  .article-wrap {
+    padding: 26px 16px 46px;
+  }
+
+  .blog-header {
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+  }
+
+  .grid,
+  .dispatch-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card,
+  .dispatch-card {
+    padding: 18px;
+  }
+
+  .blog-cta-actions {
+    flex-direction: column;
+  }
+
+  .blog-cta-actions .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+}
