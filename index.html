@@ -18,123 +18,161 @@
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/core.css">
   <link rel="icon" type="image/png" href="images/favicon.jfif">
-  <script type="application/ld+json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://www.bowloutrn.com/#restaurant",
+  "name": "Bowl Out Rice and Noodles",
+  "alternateName": "Bowl Out",
+  "url": "https://www.bowloutrn.com/",
+  "logo": "https://www.bowloutrn.com/images/logo.png",
+  "image": [
+    "https://www.bowloutrn.com/images/hero-bowls.jpg"
+  ],
+  "description": "Family-owned Asian comfort food restaurant inside Liberty Collective at Liberty Center in Liberty Township, OH, serving handcrafted miso and shoyu ramen, fresh tuna and salmon poke bowls, crispy chicken karaage, and teriyaki rice bowls.",
+  "telephone": "+1-513-000-0000",
+  "priceRange": "$$",
+  "servesCuisine": [
+    "Asian",
+    "Japanese",
+    "Ramen",
+    "Poke",
+    "Rice Bowls",
+    "Noodles"
+  ],
+  "acceptsReservations": "False",
+  "hasMenu": "https://order.toasttab.com/online/bowl-out-liberty-collective",
+  "amenityFeature": [
     {
-      "@context": "https://schema.org",
-      "@type": "Restaurant",
-      "@id": "https://www.bowloutrn.com/#restaurant",
-      "name": "Bowl Out Rice and Noodles",
-      "alternateName": "Bowl Out",
-      "url": "https://www.bowloutrn.com/",
-      "logo": "https://www.bowloutrn.com/images/logo.png",
-      "image": [
-        "https://www.bowloutrn.com/images/hero-bowls.jpg"
+      "@type": "LocationFeatureSpecification",
+      "name": "Dine-in food hall seating",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Takeout",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Delivery",
+      "value": true
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7100 Foundry Row, Suite 120 (Inside Liberty Collective)",
+    "addressLocality": "Liberty Township",
+    "addressRegion": "OH",
+    "postalCode": "45069",
+    "addressCountry": "US"
+  },
+  "containedInPlace": {
+    "@type": "ShoppingCenter",
+    "name": "Liberty Center",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7100 Foundry Row",
+      "addressLocality": "Liberty Township",
+      "addressRegion": "OH",
+      "postalCode": "45069",
+      "addressCountry": "US"
+    }
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 39.3739,
+    "longitude": -84.3775
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Liberty Township"
+    },
+    {
+      "@type": "City",
+      "name": "West Chester"
+    },
+    {
+      "@type": "City",
+      "name": "Monroe"
+    },
+    {
+      "@type": "City",
+      "name": "Mason"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
       ],
-      "description": "Family-owned Asian comfort food restaurant inside Liberty Collective at Liberty Center in Liberty Township, OH, serving handcrafted miso and shoyu ramen, fresh tuna and salmon poke bowls, crispy chicken karaage, and teriyaki rice bowls.",
-      "telephone": "+1-513-000-0000",
-      "priceRange": "$$",
-      "servesCuisine": [
-        "Asian",
-        "Japanese",
-        "Ramen",
-        "Poke",
-        "Rice Bowls",
-        "Noodles"
+      "opens": "11:00",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday"
       ],
-      "acceptsReservations": "False",
-      "hasMenu": "https://www.bowloutrn.com/#menu",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "7100 Foundry Row, Suite 120 (Inside Liberty Collective)",
-        "addressLocality": "Liberty Township",
-        "addressRegion": "OH",
-        "postalCode": "45069",
-        "addressCountry": "US"
-      },
-      "containedInPlace": {
-        "@type": "ShoppingCenter",
-        "name": "Liberty Center",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "7100 Foundry Row",
-          "addressLocality": "Liberty Township",
-          "addressRegion": "OH",
-          "postalCode": "45069",
-          "addressCountry": "US"
-        }
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 39.3739,
-        "longitude": -84.3775
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Liberty Township"
-        },
-        {
-          "@type": "City",
-          "name": "West Chester"
-        },
-        {
-          "@type": "City",
-          "name": "Monroe"
-        },
-        {
-          "@type": "City",
-          "name": "Mason"
-        }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday"
-          ],
-          "opens": "11:00",
-          "closes": "21:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Friday",
-            "Saturday"
-          ],
-          "opens": "11:00",
-          "closes": "22:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "11:00",
-          "closes": "20:00"
-        }
-      ],
-      "potentialAction": {
-        "@type": "OrderAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "https://www.bowloutrn.com/#menu",
-          "inLanguage": "en-US",
-          "actionPlatform": [
-            "http://schema.org/DesktopWebPlatform",
-            "http://schema.org/MobileWebPlatform"
-          ]
-        },
-        "deliveryMethod": [
-          "http://purl.org/goodrelations/v1#DeliveryModePickUp"
+      "opens": "11:00",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "11:00",
+      "closes": "20:00"
+    }
+  ],
+  "potentialAction": [
+    {
+      "@type": "OrderAction",
+      "name": "Order Pickup or Delivery via Toast",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://order.toasttab.com/online/bowl-out-liberty-collective",
+        "inLanguage": "en-US",
+        "actionPlatform": [
+          "http://schema.org/DesktopWebPlatform",
+          "http://schema.org/MobileWebPlatform"
         ]
       },
-      "sameAs": [
-        "https://www.instagram.com/bowloutrn",
-        "https://www.facebook.com/bowloutrn"
+      "deliveryMethod": [
+        "http://purl.org/goodrelations/v1#DeliveryModePickUp",
+        "http://purl.org/goodrelations/v1#DeliveryModeOwnFleet"
+      ]
+    },
+    {
+      "@type": "OrderAction",
+      "name": "Order via DoorDash",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.doordash.com/store/bowl-out-rice-and-noodles-liberty-township-53318999/126678565/",
+        "inLanguage": "en-US",
+        "actionPlatform": [
+          "http://schema.org/DesktopWebPlatform",
+          "http://schema.org/MobileWebPlatform"
+        ]
+      },
+      "deliveryMethod": [
+        "http://purl.org/goodrelations/v1#DeliveryModePickUp",
+        "http://purl.org/goodrelations/v1#DeliveryModeOwnFleet"
       ]
     }
-    </script>
+  ],
+  "sameAs": [
+    "https://www.instagram.com/bowloutrn",
+    "https://www.facebook.com/bowloutrn"
+  ]
+}
+</script>
   <link rel="canonical" href="https://www.bowloutrn.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Bowl Out Rice and Noodles">
